@@ -1,0 +1,5 @@
+Wxh: relative error = 7.19e-11
+Whh: relative error = 7.61e-11
+bh: relative error = 5.00e-11
+Why: relative error = 6.09e-11
+by: relative error = 1.16e-11

@@ -1,0 +1,11 @@
+delay,cell,test_acc,params,train_s
+10,SimpleRNN,1.0,1348,2.6
+10,LSTM,1.0,4996,5.2
+10,GRU,1.0,3876,4.5
+30,SimpleRNN,1.0,1348,7.6
+30,LSTM,1.0,4996,9.7
+30,GRU,1.0,3876,15.0
+60,SimpleRNN,0.528,1348,9.7
+60,LSTM,0.806,4996,14.8
+60,GRU,1.0,3876,15.1
+60,LSTM (chrono init),1.0,4996,15.1

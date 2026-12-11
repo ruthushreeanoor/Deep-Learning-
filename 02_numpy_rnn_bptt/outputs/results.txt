@@ -1,0 +1,4 @@
+test accuracy: 0.9900
+macro F1: 0.9900
+parameters: 11530
+training time (s): 46.0
